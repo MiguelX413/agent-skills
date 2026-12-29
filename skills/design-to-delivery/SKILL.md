@@ -42,7 +42,8 @@ without assuming the answer to another question in that batch. For each:
 - Make “yes” accept that recommendation when the question is binary.
 - Allow the user to propose a different answer.
 
-Use an interactive question interface when available; ordinary chat works too.
+Ask through the host's interactive question interface whenever one is available.
+Use ordinary chat only when there is none.
 Wait for answers before deciding dependent questions. If the user asks for pros
 and cons, explain them before seeking a choice. Recommendations remain proposals
 until accepted. Do not silently interpret an ambiguous answer as agreement.
